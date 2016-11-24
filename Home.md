@@ -1,3 +1,3 @@
 Welcome to the TinyDB-implementatin-using-python wiki!
 
-TinyDB implementation using python  
+**TinyDB implementation using python  **
